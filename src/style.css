@@ -289,3 +289,11 @@ dialog::backdrop{background:#000e;backdrop-filter:blur(7px)}
   :root{scroll-behavior:auto}
   *{transition:none!important;animation:none!important}
 }
+
+.visually-hidden{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.collection[data-active=false],.collection-label{display:none}
+@media (scripting:none){
+  .selector,.menu-toggle{display:none}
+  .collection[data-active=false],.collection-label{display:block}
+  .collection-label{margin:2rem 0 1rem;font-size:1.65rem}
+}
